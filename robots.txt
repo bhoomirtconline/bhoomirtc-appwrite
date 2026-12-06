@@ -1,0 +1,4 @@
+# PLACEHOLDER — Appwrite generates the serving address as a hash (https://<hash>.appwrite.network) when the Site is created. Re-point to the ACTUAL address before logging.
+User-agent: *
+Allow: /
+Sitemap: https://PLACEHOLDER.appwrite.network/sitemap.xml
