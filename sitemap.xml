@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- PLACEHOLDER — Appwrite generates the serving address as a hash (https://<hash>.appwrite.network) when the Site is created. Re-point to the ACTUAL address before logging. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://PLACEHOLDER.appwrite.network/</loc></url>
-  <url><loc>https://PLACEHOLDER.appwrite.network/check-rtc.html</loc></url>
-  <url><loc>https://PLACEHOLDER.appwrite.network/mutation-status.html</loc></url>
-  <url><loc>https://PLACEHOLDER.appwrite.network/irtc-download.html</loc></url>
-  <url><loc>https://PLACEHOLDER.appwrite.network/kharab-portion.html</loc></url>
-  <url><loc>https://PLACEHOLDER.appwrite.network/find-survey-number.html</loc></url>
-  <url><loc>https://PLACEHOLDER.appwrite.network/b-khata.html</loc></url>
+  <url><loc>https://bhoomirtc-appwrite.appwrite.network/</loc></url>
+  <url><loc>https://bhoomirtc-appwrite.appwrite.network/check-rtc.html</loc></url>
+  <url><loc>https://bhoomirtc-appwrite.appwrite.network/mutation-status.html</loc></url>
+  <url><loc>https://bhoomirtc-appwrite.appwrite.network/irtc-download.html</loc></url>
+  <url><loc>https://bhoomirtc-appwrite.appwrite.network/kharab-portion.html</loc></url>
+  <url><loc>https://bhoomirtc-appwrite.appwrite.network/find-survey-number.html</loc></url>
+  <url><loc>https://bhoomirtc-appwrite.appwrite.network/b-khata.html</loc></url>
 </urlset>
